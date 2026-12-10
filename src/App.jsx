@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import Menu from './components/Menu/Menu';
 import SettingsContextProvider from './context/SettingsContext';
 import './App.scss';
-import * as firebase from 'firebase/app';
+import firebase from 'firebase/compat/app';
 import { DB_CONFIG } from './config/FirebaseConfig';
 
 function App() {

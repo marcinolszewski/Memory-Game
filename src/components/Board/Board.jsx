@@ -14,8 +14,8 @@ import {
   menuMusic,
 } from '../../componentAssets/Sounds';
 
-import * as firebase from 'firebase/app';
-import 'firebase/database';
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/database';
 
 class Board extends Component {
   static contextType = SettingsContext;

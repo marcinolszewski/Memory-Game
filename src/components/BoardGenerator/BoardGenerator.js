@@ -1,4 +1,3 @@
-import { v4 as uuidv4 } from 'uuid';
 import { animals, frozen } from '../../componentAssets/Images';
 
 const BoardGenerator = (cardBack, boardSize) => {
@@ -18,7 +17,7 @@ const BoardGenerator = (cardBack, boardSize) => {
       () => Math.random() - 0.5
     );
 
-    shuffledArray.forEach((el) => (el.id = uuidv4()));
+    shuffledArray.forEach((el) => (el.id = crypto.randomUUID()));
 
     return shuffledArray;
   };
