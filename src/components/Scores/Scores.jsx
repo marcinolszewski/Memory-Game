@@ -2,7 +2,8 @@ import React, { useState, useEffect, useContext } from 'react';
 import { SettingsContext } from '../../context/SettingsContext';
 import styles from './Scores.module.scss';
 import '../../Globals.scss';
-import * as firebase from 'firebase/app';
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/database';
 import Spinner from '../Spinner/Spinner';
 import MenuBtn from '../MenuBtn/MenuBtn';
 
